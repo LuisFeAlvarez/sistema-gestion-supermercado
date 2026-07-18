@@ -1,0 +1,1 @@
+Sistema de gestión para supermercado en PHP y MySQL. Desarrollo modular para el control de inventario, mermas y asistencia de personal, estructurado con lógica transaccional PDO.
